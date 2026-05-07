@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', 'segoe UI', sans-serif;
+}
+
+body {
+    background: #ebebeb;
+    color: rgb(2, 2, 2);
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background: linear-gradient(180deg, rgb(26, 19, 126));
+    padding: 30px 25px;
+    position: fixed;
+    height: 100vh;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.sidebar a {
+    color: #d4cbcb;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #22337e;
+    color: rgb(113, 177, 241);
+}
+
+.sidebar a:active {
+    background: linear-gradient(135deg, #4d85c6, #2b4786);
+    color: #d4cbcb;
+    font-weight: 600;
+}
+
+.sidebar .logout {
+    margin-top: 200px;
+    background: rgba(17, 75, 169, 0.279);
+    color: rgb(209, 39, 39);
+}
+
+.main {
+    margin-left: 260px;
+    padding: 40px;
+    width: 100%;
+}
+
+.topbar h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #121d52;
+}
+
+.topbar p {
+    margin-top: 5px;
+    color: #343333;
+}
+
+.cards {
+    margin-top: 43px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    border-radius: 10px;
+    padding: 36px;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.15);
+    border: 1px solid #1064c4;
+    transition: 0.35s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 35px 80px rgba(57, 54, 54, 0.53);
+}
+
+.card h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #121d52;
+    margin-bottom: 10px;
+}
+
+.card span {
+    font-size: 36px;
+    font-weight: 600;
+    color: #c21f1f;
+}
+
+@media (max-width: 760px) {
+    .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+body {
+    flex-direction: column;
+}
+
+.main {
+    margin-left: 0;
+}
+}
